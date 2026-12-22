@@ -8,6 +8,8 @@
 **Problem statement: Companies often learn that an employee is unhappy only when they resign. Replacing people costs time and money. Can we estimate who is likely to leave from employee data?**
 
 **Solution: An Artificial Neural Network that takes an employee's details and returns the probability of leaving, served through a Streamlit web app**
+
+
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
